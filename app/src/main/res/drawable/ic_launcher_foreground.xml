@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- أيقونة مبدئية: دمبل بسيط. يمكن استبدالها بتصميم نهائي لاحقاً. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-35">
+        <path
+            android:fillColor="#B8C7D9"
+            android:pathData="M24,50h60v8h-60z" />
+        <path
+            android:fillColor="#DDEBF7"
+            android:pathData="M18,36h6v36h-6z" />
+        <path
+            android:fillColor="#6E8299"
+            android:pathData="M10,41h8v26h-8z" />
+        <path
+            android:fillColor="#DDEBF7"
+            android:pathData="M84,36h6v36h-6z" />
+        <path
+            android:fillColor="#6E8299"
+            android:pathData="M90,41h8v26h-8z" />
+    </group>
+</vector>

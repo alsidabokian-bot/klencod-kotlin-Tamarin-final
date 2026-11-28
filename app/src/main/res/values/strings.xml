@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تمارين</string>
+
+    <string name="nav_programs">البرامج</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="programs_title">برامجي</string>
+    <string name="programs_empty_title">لا توجد برامج بعد</string>
+    <string name="programs_empty_message">أنشئ برنامجك التدريبي الأول بالضغط على زر برنامج جديد.</string>
+    <string name="program_new">برنامج جديد</string>
+    <string name="dialog_new_program_title">برنامج جديد</string>
+    <string name="dialog_rename_program_title">تغيير اسم البرنامج</string>
+    <string name="program_name_label">اسم البرنامج</string>
+    <string name="program_exercises_count">عدد التمارين: %1$d</string>
+    <string name="program_not_found">البرنامج غير موجود</string>
+    <string name="program_not_found_message">قد يكون البرنامج قد حُذف.</string>
+    <string name="delete_program_title">حذف البرنامج؟</string>
+    <string name="delete_program_message">سيتم حذف البرنامج وكل تمارينه نهائياً.</string>
+
+    <string name="exercise_new">تمرين جديد</string>
+    <string name="exercise_new_title">تمرين جديد</string>
+    <string name="exercise_edit_title">تعديل التمرين</string>
+    <string name="exercise_empty_title">لا توجد تمارين بعد</string>
+    <string name="exercise_empty_message">أضف أول تمرين إلى هذا البرنامج بالضغط على زر تمرين جديد.</string>
+    <string name="exercise_name_label">اسم التمرين</string>
+    <string name="exercise_rounds_label">عدد الجولات</string>
+    <string name="exercise_mode_label">طريقة التمرين</string>
+    <string name="mode_reps">بالعدات</string>
+    <string name="mode_duration">بالوقت</string>
+    <string name="exercise_reps_label">عدد العدات في الجولة</string>
+    <string name="exercise_duration_label">مدة الجولة بالثواني</string>
+    <string name="exercise_rest_label">الراحة بين الجولات بالثواني</string>
+    <string name="exercise_summary_reps">الجولات: %1$d · العدات: %2$d</string>
+    <string name="exercise_summary_duration">الجولات: %1$d · المدة: %2$d ثانية</string>
+    <string name="exercise_rest_summary">الراحة: %1$d ثانية</string>
+    <string name="delete_exercise_title">حذف التمرين؟</string>
+    <string name="delete_exercise_message">لا يمكن التراجع عن هذا الإجراء.</string>
+
+    <string name="error_required">هذا الحقل مطلوب</string>
+    <string name="error_rounds">أدخل رقماً بين 1 و999</string>
+    <string name="error_reps">أدخل رقماً بين 1 و9999</string>
+    <string name="error_seconds">أدخل رقماً بين 1 و3600</string>
+    <string name="error_rest">أدخل رقماً بين 0 و3600</string>
+
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_rename">تغيير الاسم</string>
+    <string name="action_more">خيارات</string>
+    <string name="back_content">رجوع</string>
+
+    <string name="history_title">السجل</string>
+    <string name="stat_sessions">الجلسات</string>
+    <string name="stat_rounds">الجولات</string>
+    <string name="stat_minutes">الدقائق</string>
+    <string name="history_empty_title">لا يوجد سجل بعد</string>
+    <string name="history_empty_message">ستُسجَّل تمارينك المنجزة هنا.</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_theme_section">المظهر</string>
+    <string name="theme_system">حسب النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+
+    <string name="workout_title">التدريب</string>
+    <string name="workout_round_format">الجولة %1$d من %2$d</string>
+    <string name="workout_resting">وقت الراحة</string>
+    <string name="workout_next">التالي</string>
+    <string name="workout_sample_exercise">ضغطات الصدر</string>
+    <string name="workout_sample_next">تمرين القرفصاء</string>
+    <string name="workout_start_program">ابدأ البرنامج</string>
+    <string name="workout_exercise_number">التمرين %1$d من %2$d</string>
+    <string name="workout_reps_label">العدات</string>
+    <string name="workout_reps_hint">أنجز العدات ثم اضغط تم</string>
+    <string name="workout_done">تم</string>
+    <string name="workout_pause">إيقاف مؤقت</string>
+    <string name="workout_resume">استئناف</string>
+    <string name="workout_stop">إيقاف التدريب</string>
+    <string name="workout_finish">إنهاء</string>
+    <string name="workout_finished_title">أحسنت! انتهى البرنامج</string>
+    <string name="workout_finished_message">أكملت جميع الجولات والتمارين.</string>
+    <string name="workout_no_session">لا توجد جلسة تدريب نشطة</string>
+
+    <string name="notification_channel_name">المؤقت أثناء التدريب</string>
+    <string name="notification_rest">استراحة · %1$s</string>
+    <string name="notification_reps">%1$s · %2$d/%3$d عدة</string>
+    <string name="notification_time">%1$s · %2$s</string>
+    <string name="notification_finished">انتهى التدريب</string>
+    <string name="workout_reps_progress">من %1$d عدة</string>
+
+    <string name="announce_work">%1$s، الجولة %2$d</string>
+    <string name="announce_rest">استرح</string>
+    <string name="announce_finished">أحسنت، انتهى البرنامج</string>
+
+    <string name="sound_section">الصوت والعدّ</string>
+    <string name="alert_sounds_label">أصوات التنبيه</string>
+    <string name="voice_label">النطق والعدّ الصوتي</string>
+    <string name="rep_tempo_label">سرعة العدّ في جولات العدات</string>
+    <string name="tempo_format">%1$d ثانية للعدّة</string>
+    <string name="arabic_unavailable">النطق العربي غير متوفر على هذا الجهاز، ستعمل أصوات التنبيه فقط.</string>
+    <string name="history_list_title">آخر الجلسات</string>
+    <string name="history_status_completed">مكتمل</string>
+    <string name="history_status_stopped">متوقف</string>
+    <string name="history_rounds_format">الجولات: %1$d من %2$d</string>
+    <string name="history_duration_format">المدة: %1$s</string>
+</resources>
